@@ -1,0 +1,8 @@
+Las plataformas tecnológicas necesitan reportes ciudadanos
+estructurados para procesar grandes volúmenes de información
+de forma automática y sin errores de interpretación. Al organizar
+los datos en campos fijos —como categoría, coordenadas geográficas
+y nivel de urgencia—, el sistema puede clasificar, priorizar y derivar
+cada caso al departamento correcto de forma inmediata. Esto elimina 
+la necesidad de leer textos largos o ambiguos, reduciendo drásticamente 
+los tiempos de respuesta y los costos operativos. 
